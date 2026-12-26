@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T17:03:47Z",
+  "updated_at": "2026-12-26T02:02:00Z",
   "reports": [
     {
       "wr_id": 460,
@@ -18,7 +18,7 @@
       "trough_price": 2900.0,
       "trough_date": "2026-12-24",
       "trough_pct": -3.97,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 459,
@@ -37,7 +37,7 @@
       "trough_price": 5930.0,
       "trough_date": "2026-12-24",
       "trough_pct": -12.67,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 458,
@@ -74,7 +74,7 @@
       "trough_price": 5880.0,
       "trough_date": "2026-12-24",
       "trough_pct": -13.53,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 455,
@@ -93,7 +93,7 @@
       "trough_price": 1975.0,
       "trough_date": "2026-12-23",
       "trough_pct": -8.14,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 454,
@@ -130,7 +130,7 @@
       "trough_price": 7280.0,
       "trough_date": "2026-12-10",
       "trough_pct": -3.7,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 452,
@@ -149,7 +149,7 @@
       "trough_price": 3700.0,
       "trough_date": "2026-12-11",
       "trough_pct": -5.73,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 451,
@@ -168,7 +168,7 @@
       "trough_price": 5680.0,
       "trough_date": "2026-12-16",
       "trough_pct": -5.33,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 450,
@@ -187,7 +187,7 @@
       "trough_price": 7420.0,
       "trough_date": "2026-12-22",
       "trough_pct": -3.51,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 449,
@@ -206,7 +206,7 @@
       "trough_price": 4615.0,
       "trough_date": "2026-12-07",
       "trough_pct": -4.35,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 448,
@@ -225,7 +225,7 @@
       "trough_price": 21200.0,
       "trough_date": "2026-12-07",
       "trough_pct": -15.03,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 447,
@@ -244,7 +244,7 @@
       "trough_price": 56100.0,
       "trough_date": "2026-12-07",
       "trough_pct": -20.65,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 446,
@@ -263,7 +263,7 @@
       "trough_price": 170000.0,
       "trough_date": "2026-12-07",
       "trough_pct": -11.78,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 444,
@@ -282,7 +282,7 @@
       "trough_price": 7710.0,
       "trough_date": "2026-12-08",
       "trough_pct": -8.54,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 443,
@@ -301,7 +301,7 @@
       "trough_price": 1351.0,
       "trough_date": "2026-12-17",
       "trough_pct": -13.67,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 442,
@@ -320,7 +320,7 @@
       "trough_price": 8540.0,
       "trough_date": "2026-12-08",
       "trough_pct": -17.96,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 441,
@@ -339,7 +339,7 @@
       "trough_price": 4300.0,
       "trough_date": "2026-12-03",
       "trough_pct": -23.08,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 439,
@@ -358,7 +358,7 @@
       "trough_price": 3005.0,
       "trough_date": "2026-12-07",
       "trough_pct": -7.96,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 438,
@@ -377,7 +377,7 @@
       "trough_price": 3770.0,
       "trough_date": "2026-12-08",
       "trough_pct": -4.07,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 437,
@@ -396,7 +396,7 @@
       "trough_price": 17120.0,
       "trough_date": "2026-12-08",
       "trough_pct": -4.68,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 436,
@@ -415,7 +415,7 @@
       "trough_price": 975.0,
       "trough_date": "2026-11-25",
       "trough_pct": -2.6,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 435,
@@ -434,7 +434,7 @@
       "trough_price": 1780.0,
       "trough_date": "2026-11-25",
       "trough_pct": -5.32,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 434,
@@ -453,7 +453,7 @@
       "trough_price": 2845.0,
       "trough_date": "2026-11-25",
       "trough_pct": -3.89,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 433,
@@ -472,7 +472,7 @@
       "trough_price": 3650.0,
       "trough_date": "2026-12-09",
       "trough_pct": -3.31,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 432,
@@ -491,7 +491,7 @@
       "trough_price": 987.0,
       "trough_date": "2026-11-25",
       "trough_pct": -8.1,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 431,
@@ -510,7 +510,7 @@
       "trough_price": 5370.0,
       "trough_date": "2026-11-23",
       "trough_pct": -9.29,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 430,
@@ -529,7 +529,7 @@
       "trough_price": 2305.0,
       "trough_date": "2026-12-03",
       "trough_pct": -28.86,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 429,
@@ -548,7 +548,7 @@
       "trough_price": 1597.0,
       "trough_date": "2026-11-23",
       "trough_pct": -4.31,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 428,
@@ -567,7 +567,7 @@
       "trough_price": 2625.0,
       "trough_date": "2026-11-27",
       "trough_pct": -11.32,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 427,
@@ -586,7 +586,7 @@
       "trough_price": 1643.0,
       "trough_date": "2026-11-23",
       "trough_pct": -5.57,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 426,
@@ -605,7 +605,7 @@
       "trough_price": 1734.0,
       "trough_date": "2026-11-23",
       "trough_pct": -11.8,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 425,
@@ -624,7 +624,7 @@
       "trough_price": 2075.0,
       "trough_date": "2026-11-16",
       "trough_pct": -2.35,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 424,
@@ -643,7 +643,7 @@
       "trough_price": 1388.0,
       "trough_date": "2026-11-13",
       "trough_pct": -4.93,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 423,
@@ -662,7 +662,7 @@
       "trough_price": 4045.0,
       "trough_date": "2026-11-23",
       "trough_pct": -32.58,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 422,
@@ -681,7 +681,7 @@
       "trough_price": 1727.0,
       "trough_date": "2026-12-17",
       "trough_pct": -16.97,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 421,
@@ -700,7 +700,7 @@
       "trough_price": 870.0,
       "trough_date": "2026-11-25",
       "trough_pct": -9.75,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 420,
@@ -719,7 +719,7 @@
       "trough_price": 927.0,
       "trough_date": "2026-11-23",
       "trough_pct": -24.76,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 419,
@@ -738,7 +738,7 @@
       "trough_price": 1976.0,
       "trough_date": "2026-11-23",
       "trough_pct": -23.11,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 418,
@@ -757,7 +757,7 @@
       "trough_price": 4655.0,
       "trough_date": "2026-11-18",
       "trough_pct": -15.36,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 417,
@@ -776,7 +776,7 @@
       "trough_price": 116600.0,
       "trough_date": "2026-11-10",
       "trough_pct": -3.72,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 416,
@@ -795,7 +795,7 @@
       "trough_price": 109200.0,
       "trough_date": "2026-11-12",
       "trough_pct": -5.45,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 414,
@@ -814,7 +814,7 @@
       "trough_price": 717.0,
       "trough_date": "2026-12-09",
       "trough_pct": -20.42,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 413,
@@ -833,7 +833,7 @@
       "trough_price": 4950.0,
       "trough_date": "2026-11-06",
       "trough_pct": -5.35,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 412,
@@ -852,7 +852,7 @@
       "trough_price": 2450.0,
       "trough_date": "2026-12-22",
       "trough_pct": -62.71,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 411,
@@ -871,7 +871,7 @@
       "trough_price": 1999.0,
       "trough_date": "2026-11-25",
       "trough_pct": -36.24,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 410,
@@ -890,7 +890,7 @@
       "trough_price": 1210.0,
       "trough_date": "2026-11-09",
       "trough_pct": -22.44,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 408,
@@ -909,7 +909,7 @@
       "trough_price": 1579.0,
       "trough_date": "2026-11-18",
       "trough_pct": -34.62,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 407,
@@ -928,7 +928,7 @@
       "trough_price": 187500.0,
       "trough_date": "2026-11-04",
       "trough_pct": -0.95,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 406,
@@ -947,7 +947,7 @@
       "trough_price": 4040.0,
       "trough_date": "2026-10-28",
       "trough_pct": -21.09,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 405,
@@ -966,7 +966,7 @@
       "trough_price": 3600.0,
       "trough_date": "2026-11-26",
       "trough_pct": -38.25,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 404,
@@ -985,7 +985,7 @@
       "trough_price": 2065.0,
       "trough_date": "2026-11-17",
       "trough_pct": -13.05,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 403,
@@ -1004,7 +1004,7 @@
       "trough_price": 2300.0,
       "trough_date": "2026-11-25",
       "trough_pct": -18.0,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 402,
@@ -1023,7 +1023,7 @@
       "trough_price": 9800.0,
       "trough_date": "2026-11-23",
       "trough_pct": -27.41,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 401,
@@ -1042,7 +1042,7 @@
       "trough_price": 39550.0,
       "trough_date": "2026-11-23",
       "trough_pct": -32.85,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 400,
@@ -1061,7 +1061,7 @@
       "trough_price": 1730.0,
       "trough_date": "2026-11-06",
       "trough_pct": -27.77,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 398,
@@ -1080,7 +1080,7 @@
       "trough_price": 1230.0,
       "trough_date": "2026-11-26",
       "trough_pct": -51.09,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 399,
@@ -1099,7 +1099,7 @@
       "trough_price": 970.0,
       "trough_date": "2026-11-23",
       "trough_pct": -33.33,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 397,
@@ -1118,7 +1118,7 @@
       "trough_price": 909.0,
       "trough_date": "2026-11-25",
       "trough_pct": -9.28,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 396,
@@ -1137,7 +1137,7 @@
       "trough_price": 2060.0,
       "trough_date": "2026-11-26",
       "trough_pct": -56.86,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 395,
@@ -1156,7 +1156,7 @@
       "trough_price": 2830.0,
       "trough_date": "2026-11-06",
       "trough_pct": -8.41,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 394,
@@ -1175,7 +1175,7 @@
       "trough_price": 1141.0,
       "trough_date": "2026-11-23",
       "trough_pct": -26.15,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 391,
@@ -1194,7 +1194,7 @@
       "trough_price": 710.0,
       "trough_date": "2026-11-23",
       "trough_pct": -40.59,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 393,
@@ -1231,7 +1231,7 @@
       "trough_price": 963.0,
       "trough_date": "2026-11-23",
       "trough_pct": -19.08,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 389,
@@ -1250,7 +1250,7 @@
       "trough_price": 995.0,
       "trough_date": "2026-11-25",
       "trough_pct": -38.88,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 388,
@@ -1269,7 +1269,7 @@
       "trough_price": 1703.0,
       "trough_date": "2026-11-09",
       "trough_pct": -29.19,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 387,
@@ -1288,7 +1288,7 @@
       "trough_price": 1651.0,
       "trough_date": "2026-11-06",
       "trough_pct": -46.83,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 386,
@@ -1307,7 +1307,7 @@
       "trough_price": 5100.0,
       "trough_date": "2026-11-04",
       "trough_pct": -19.3,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 385,
@@ -1326,7 +1326,7 @@
       "trough_price": 1950.0,
       "trough_date": "2026-11-26",
       "trough_pct": -50.19,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 384,
@@ -1345,7 +1345,7 @@
       "trough_price": 1624.0,
       "trough_date": "2026-11-23",
       "trough_pct": -38.72,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 383,
@@ -1364,7 +1364,7 @@
       "trough_price": 13020.0,
       "trough_date": "2026-11-06",
       "trough_pct": -21.38,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 382,
@@ -1383,7 +1383,7 @@
       "trough_price": 717.0,
       "trough_date": "2026-12-09",
       "trough_pct": -30.32,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 381,
@@ -1402,7 +1402,7 @@
       "trough_price": 5430.0,
       "trough_date": "2026-11-06",
       "trough_pct": -22.76,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 380,
@@ -1421,7 +1421,7 @@
       "trough_price": 1775.0,
       "trough_date": "2026-12-11",
       "trough_pct": -56.76,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 379,
@@ -1440,7 +1440,7 @@
       "trough_price": 1745.0,
       "trough_date": "2026-11-06",
       "trough_pct": -24.62,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 378,
@@ -1459,7 +1459,7 @@
       "trough_price": 4495.0,
       "trough_date": "2026-10-30",
       "trough_pct": -5.27,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 377,
@@ -1478,7 +1478,7 @@
       "trough_price": 2750.0,
       "trough_date": "2026-11-06",
       "trough_pct": -21.32,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 376,
@@ -1497,7 +1497,7 @@
       "trough_price": 1880.0,
       "trough_date": "2026-11-03",
       "trough_pct": -5.0,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 375,
@@ -1516,7 +1516,7 @@
       "trough_price": 1219.0,
       "trough_date": "2026-11-24",
       "trough_pct": -33.86,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 374,
@@ -1535,7 +1535,7 @@
       "trough_price": 10300.0,
       "trough_date": "2026-09-08",
       "trough_pct": -15.02,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 373,
@@ -1554,7 +1554,7 @@
       "trough_price": 4865.0,
       "trough_date": "2026-11-23",
       "trough_pct": -18.65,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 372,
@@ -1573,7 +1573,7 @@
       "trough_price": 4460.0,
       "trough_date": "2026-10-15",
       "trough_pct": -13.73,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 371,
@@ -1592,7 +1592,7 @@
       "trough_price": 4190.0,
       "trough_date": "2026-08-25",
       "trough_pct": -5.63,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 370,
@@ -1611,7 +1611,7 @@
       "trough_price": 3600.0,
       "trough_date": "2026-11-26",
       "trough_pct": 473.25,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 369,
@@ -1630,7 +1630,7 @@
       "trough_price": 1554.0,
       "trough_date": "2026-12-22",
       "trough_pct": -44.6,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 368,
@@ -1649,7 +1649,7 @@
       "trough_price": 1210.0,
       "trough_date": "2026-11-09",
       "trough_pct": -43.98,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 367,
@@ -1668,7 +1668,7 @@
       "trough_price": 3650.0,
       "trough_date": "2026-12-09",
       "trough_pct": -24.82,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 366,
@@ -1705,7 +1705,7 @@
       "trough_price": 2530.0,
       "trough_date": "2026-11-24",
       "trough_pct": -23.33,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 364,
@@ -1724,7 +1724,7 @@
       "trough_price": 4720.0,
       "trough_date": "2026-10-15",
       "trough_pct": -10.78,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 363,
@@ -1743,7 +1743,7 @@
       "trough_price": 3775.0,
       "trough_date": "2026-12-17",
       "trough_pct": -52.52,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 362,
@@ -1762,7 +1762,7 @@
       "trough_price": 3025.0,
       "trough_date": "2026-11-04",
       "trough_pct": 210.26,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 361,
@@ -1799,7 +1799,7 @@
       "trough_price": 9820.0,
       "trough_date": "2026-11-06",
       "trough_pct": -34.36,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 359,
@@ -1818,7 +1818,7 @@
       "trough_price": 461.0,
       "trough_date": "2026-11-26",
       "trough_pct": -64.7,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 358,
@@ -1837,7 +1837,7 @@
       "trough_price": 1108.0,
       "trough_date": "2026-11-06",
       "trough_pct": -22.25,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 357,
@@ -1856,7 +1856,7 @@
       "trough_price": 1662.0,
       "trough_date": "2026-12-11",
       "trough_pct": -34.18,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 356,
@@ -1875,7 +1875,7 @@
       "trough_price": 1600.0,
       "trough_date": "2026-11-17",
       "trough_pct": -27.77,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 355,
@@ -1894,7 +1894,7 @@
       "trough_price": 1153.0,
       "trough_date": "2026-11-23",
       "trough_pct": -32.89,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 353,
@@ -1913,7 +1913,7 @@
       "trough_price": 173700.0,
       "trough_date": "2026-10-13",
       "trough_pct": -2.74,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 352,
@@ -1932,7 +1932,7 @@
       "trough_price": 1700.0,
       "trough_date": "2026-07-30",
       "trough_pct": -14.91,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 351,
@@ -1951,7 +1951,7 @@
       "trough_price": 621.0,
       "trough_date": "2026-07-29",
       "trough_pct": -5.34,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 350,
@@ -1970,7 +1970,7 @@
       "trough_price": 950.0,
       "trough_date": "2026-08-21",
       "trough_pct": -40.33,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 349,
@@ -1989,7 +1989,7 @@
       "trough_price": 1141.0,
       "trough_date": "2026-11-23",
       "trough_pct": -21.96,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 348,
@@ -2008,7 +2008,7 @@
       "trough_price": 2305.0,
       "trough_date": "2026-12-03",
       "trough_pct": -50.16,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 347,
@@ -2027,7 +2027,7 @@
       "trough_price": 911.0,
       "trough_date": "2026-07-29",
       "trough_pct": -16.27,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 346,
@@ -2046,7 +2046,7 @@
       "trough_price": 930.0,
       "trough_date": "2026-07-29",
       "trough_pct": -11.51,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 344,
@@ -2065,7 +2065,7 @@
       "trough_price": 567000.0,
       "trough_date": "2026-11-23",
       "trough_pct": -40.25,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 345,
@@ -2084,7 +2084,7 @@
       "trough_price": 93100.0,
       "trough_date": "2026-11-23",
       "trough_pct": -36.49,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 342,
@@ -2121,7 +2121,7 @@
       "trough_price": 2450.0,
       "trough_date": "2026-12-22",
       "trough_pct": -74.59,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 340,
@@ -2140,7 +2140,7 @@
       "trough_price": 710.0,
       "trough_date": "2026-11-23",
       "trough_pct": -45.09,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 339,
@@ -2159,7 +2159,7 @@
       "trough_price": 5430.0,
       "trough_date": "2026-11-06",
       "trough_pct": -21.98,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 338,
@@ -2178,7 +2178,7 @@
       "trough_price": 1064.0,
       "trough_date": "2026-09-17",
       "trough_pct": -45.77,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 337,
@@ -2197,7 +2197,7 @@
       "trough_price": 4305.0,
       "trough_date": "2026-10-07",
       "trough_pct": -23.81,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 336,
@@ -2216,7 +2216,7 @@
       "trough_price": 3630.0,
       "trough_date": "2026-07-14",
       "trough_pct": -24.22,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 335,
@@ -2235,7 +2235,7 @@
       "trough_price": 4000.0,
       "trough_date": "2026-07-28",
       "trough_pct": -20.32,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 334,
@@ -2254,7 +2254,7 @@
       "trough_price": 3025.0,
       "trough_date": "2026-11-04",
       "trough_pct": 215.1,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 333,
@@ -2273,7 +2273,7 @@
       "trough_price": 980.0,
       "trough_date": "2026-07-29",
       "trough_pct": -43.74,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 332,
@@ -2292,7 +2292,7 @@
       "trough_price": 1321.0,
       "trough_date": "2026-07-29",
       "trough_pct": -27.42,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 331,
@@ -2311,7 +2311,7 @@
       "trough_price": 3605.0,
       "trough_date": "2026-07-30",
       "trough_pct": -35.39,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 329,
@@ -2330,7 +2330,7 @@
       "trough_price": 3710.0,
       "trough_date": "2026-07-30",
       "trough_pct": -47.0,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 328,
@@ -2349,7 +2349,7 @@
       "trough_price": 2300.0,
       "trough_date": "2026-11-25",
       "trough_pct": -17.27,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 326,
@@ -2368,7 +2368,7 @@
       "trough_price": 4400.0,
       "trough_date": "2026-11-09",
       "trough_pct": -38.03,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 325,
@@ -2387,7 +2387,7 @@
       "trough_price": 159200.0,
       "trough_date": "2026-06-24",
       "trough_pct": -4.33,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 324,
@@ -2406,7 +2406,7 @@
       "trough_price": 4240.0,
       "trough_date": "2026-06-08",
       "trough_pct": -10.74,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 323,
@@ -2425,7 +2425,7 @@
       "trough_price": 2070.0,
       "trough_date": "2026-11-09",
       "trough_pct": -35.21,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 322,
@@ -2444,7 +2444,7 @@
       "trough_price": 3965.0,
       "trough_date": "2026-12-18",
       "trough_pct": -48.31,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 321,
@@ -2463,7 +2463,7 @@
       "trough_price": 3025.0,
       "trough_date": "2026-11-04",
       "trough_pct": 196.57,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 320,
@@ -2500,7 +2500,7 @@
       "trough_price": 1219.0,
       "trough_date": "2026-11-24",
       "trough_pct": -43.43,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 317,
@@ -2519,7 +2519,7 @@
       "trough_price": 2855.0,
       "trough_date": "2026-11-23",
       "trough_pct": -46.54,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 316,
@@ -2538,7 +2538,7 @@
       "trough_price": 901.0,
       "trough_date": "2026-06-25",
       "trough_pct": -38.12,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 315,
@@ -2557,7 +2557,7 @@
       "trough_price": 970.0,
       "trough_date": "2026-11-23",
       "trough_pct": -48.68,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 314,
@@ -2576,7 +2576,7 @@
       "trough_price": 1550.0,
       "trough_date": "2026-07-30",
       "trough_pct": -50.4,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 313,
@@ -2595,7 +2595,7 @@
       "trough_price": 1064.0,
       "trough_date": "2026-09-17",
       "trough_pct": -60.88,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 312,
@@ -2614,7 +2614,7 @@
       "trough_price": 2020.0,
       "trough_date": "2026-12-24",
       "trough_pct": -70.34,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 311,
@@ -2633,7 +2633,7 @@
       "trough_price": 1775.0,
       "trough_date": "2026-12-11",
       "trough_pct": -83.67,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 310,
@@ -2652,7 +2652,7 @@
       "trough_price": 158500.0,
       "trough_date": "2026-06-08",
       "trough_pct": -21.14,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 309,
@@ -2671,7 +2671,7 @@
       "trough_price": 17830.0,
       "trough_date": "2026-11-23",
       "trough_pct": -71.74,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 308,
@@ -2690,7 +2690,7 @@
       "trough_price": 990.0,
       "trough_date": "2026-12-23",
       "trough_pct": -68.82,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 307,
@@ -2727,7 +2727,7 @@
       "trough_price": 4635.0,
       "trough_date": "2026-11-23",
       "trough_pct": 335.21,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 305,
@@ -2746,7 +2746,7 @@
       "trough_price": 2725.0,
       "trough_date": "2026-06-08",
       "trough_pct": 466.53,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 304,
@@ -2765,7 +2765,7 @@
       "trough_price": 799.0,
       "trough_date": "2026-08-03",
       "trough_pct": -44.36,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 303,
@@ -2802,7 +2802,7 @@
       "trough_price": 3110.0,
       "trough_date": "2026-06-26",
       "trough_pct": 47.74,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 301,
@@ -2821,7 +2821,7 @@
       "trough_price": 11000.0,
       "trough_date": "2026-07-29",
       "trough_pct": -36.34,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 300,
@@ -2840,7 +2840,7 @@
       "trough_price": 41250.0,
       "trough_date": "2026-11-09",
       "trough_pct": -51.7,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 298,
@@ -2859,7 +2859,7 @@
       "trough_price": 8050.0,
       "trough_date": "2026-12-09",
       "trough_pct": -91.51,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 297,
@@ -2878,7 +2878,7 @@
       "trough_price": 4400.0,
       "trough_date": "2026-11-09",
       "trough_pct": -62.62,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 296,
@@ -2897,7 +2897,7 @@
       "trough_price": 14180.0,
       "trough_date": "2026-07-30",
       "trough_pct": -48.34,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 295,
@@ -2916,7 +2916,7 @@
       "trough_price": 2500.0,
       "trough_date": "2026-07-30",
       "trough_pct": -53.36,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 294,
@@ -2935,7 +2935,7 @@
       "trough_price": 1700.0,
       "trough_date": "2026-07-30",
       "trough_pct": -22.2,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 293,
@@ -2954,7 +2954,7 @@
       "trough_price": 5300.0,
       "trough_date": "2026-11-09",
       "trough_pct": -44.33,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 292,
@@ -2973,7 +2973,7 @@
       "trough_price": 42100.0,
       "trough_date": "2026-06-24",
       "trough_pct": -23.59,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 291,
@@ -2992,7 +2992,7 @@
       "trough_price": 4855.0,
       "trough_date": "2026-06-01",
       "trough_pct": -1.82,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 290,
@@ -3011,7 +3011,7 @@
       "trough_price": 2855.0,
       "trough_date": "2026-11-23",
       "trough_pct": -43.8,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 289,
@@ -3030,7 +3030,7 @@
       "trough_price": 6300.0,
       "trough_date": "2026-07-30",
       "trough_pct": -50.7,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 288,
@@ -3085,7 +3085,7 @@
       "trough_price": 1420.0,
       "trough_date": "2026-11-23",
       "trough_pct": -63.68,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 284,
@@ -3104,7 +3104,7 @@
       "trough_price": 3650.0,
       "trough_date": "2026-12-09",
       "trough_pct": -31.0,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 283,
@@ -3123,7 +3123,7 @@
       "trough_price": 1064.0,
       "trough_date": "2026-09-17",
       "trough_pct": -44.29,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 282,
@@ -3160,7 +3160,7 @@
       "trough_price": 4635.0,
       "trough_date": "2026-11-23",
       "trough_pct": 484.49,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 279,
@@ -3179,7 +3179,7 @@
       "trough_price": 486.0,
       "trough_date": "2026-03-23",
       "trough_pct": -31.55,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 278,
@@ -3198,7 +3198,7 @@
       "trough_price": 3600.0,
       "trough_date": "2026-11-26",
       "trough_pct": 127.99,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 277,
@@ -3217,7 +3217,7 @@
       "trough_price": 4050.0,
       "trough_date": "2026-07-29",
       "trough_pct": 262.9,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 276,
@@ -3236,7 +3236,7 @@
       "trough_price": 1041.0,
       "trough_date": "2026-07-29",
       "trough_pct": -28.8,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 275,
@@ -3255,7 +3255,7 @@
       "trough_price": 901.0,
       "trough_date": "2026-06-25",
       "trough_pct": -55.06,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 272,
@@ -3274,7 +3274,7 @@
       "trough_price": 8600.0,
       "trough_date": "2026-11-23",
       "trough_pct": -81.41,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 273,
@@ -3293,7 +3293,7 @@
       "trough_price": 7960.0,
       "trough_date": "2026-11-23",
       "trough_pct": -79.13,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 274,
@@ -3312,7 +3312,7 @@
       "trough_price": 5450.0,
       "trough_date": "2026-11-25",
       "trough_pct": -48.19,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 271,
@@ -3331,7 +3331,7 @@
       "trough_price": 2270.0,
       "trough_date": "2026-06-08",
       "trough_pct": -50.97,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 270,
@@ -3350,7 +3350,7 @@
       "trough_price": 6720.0,
       "trough_date": "2026-11-25",
       "trough_pct": -49.13,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 269,
@@ -3369,7 +3369,7 @@
       "trough_price": 158500.0,
       "trough_date": "2026-06-08",
       "trough_pct": -27.95,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 268,
@@ -3388,7 +3388,7 @@
       "trough_price": 3110.0,
       "trough_date": "2026-06-26",
       "trough_pct": 119.63,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 267,
@@ -3407,7 +3407,7 @@
       "trough_price": 2255.0,
       "trough_date": "2026-11-23",
       "trough_pct": -60.92,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 266,
@@ -3426,7 +3426,7 @@
       "trough_price": 7440.0,
       "trough_date": "2026-11-23",
       "trough_pct": -63.08,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 265,
@@ -3445,7 +3445,7 @@
       "trough_price": 3650.0,
       "trough_date": "2026-12-09",
       "trough_pct": -21.59,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 264,
@@ -3464,7 +3464,7 @@
       "trough_price": 950.0,
       "trough_date": "2026-08-21",
       "trough_pct": 0.74,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 263,
@@ -3483,7 +3483,7 @@
       "trough_price": 2855.0,
       "trough_date": "2026-11-23",
       "trough_pct": -12.15,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 262,
@@ -3502,7 +3502,7 @@
       "trough_price": 3285.0,
       "trough_date": "2026-11-23",
       "trough_pct": -3.52,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 261,
@@ -3521,7 +3521,7 @@
       "trough_price": 2400.0,
       "trough_date": "2026-06-29",
       "trough_pct": -26.83,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 260,
@@ -3540,7 +3540,7 @@
       "trough_price": 1683.0,
       "trough_date": "2026-03-04",
       "trough_pct": -10.38,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 259,
@@ -3559,7 +3559,7 @@
       "trough_price": 2100.0,
       "trough_date": "2026-11-23",
       "trough_pct": -51.16,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 258,
@@ -3578,7 +3578,7 @@
       "trough_price": 1420.0,
       "trough_date": "2026-11-23",
       "trough_pct": -69.13,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 257,
@@ -3597,7 +3597,7 @@
       "trough_price": 1219.0,
       "trough_date": "2026-11-24",
       "trough_pct": -57.3,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 256,
@@ -3616,7 +3616,7 @@
       "trough_price": 880.0,
       "trough_date": "2026-12-11",
       "trough_pct": -66.73,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 255,
@@ -3635,7 +3635,7 @@
       "trough_price": 3000.0,
       "trough_date": "2026-06-24",
       "trough_pct": -60.58,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 254,
@@ -3654,7 +3654,7 @@
       "trough_price": 2260.0,
       "trough_date": "2026-06-10",
       "trough_pct": -36.87,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 253,
@@ -3673,7 +3673,7 @@
       "trough_price": 1600.0,
       "trough_date": "2026-07-28",
       "trough_pct": -5.33,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 252,
@@ -3692,7 +3692,7 @@
       "trough_price": 2525.0,
       "trough_date": "2026-11-25",
       "trough_pct": -37.11,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 251,
@@ -3711,7 +3711,7 @@
       "trough_price": 5430.0,
       "trough_date": "2026-11-06",
       "trough_pct": -55.96,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 250,
@@ -3730,7 +3730,7 @@
       "trough_price": 1683.0,
       "trough_date": "2026-03-04",
       "trough_pct": -30.74,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 249,
@@ -3749,7 +3749,7 @@
       "trough_price": 3110.0,
       "trough_date": "2026-06-26",
       "trough_pct": 84.9,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 248,
@@ -3768,7 +3768,7 @@
       "trough_price": 42100.0,
       "trough_date": "2026-06-24",
       "trough_pct": -44.68,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 247,
@@ -3787,7 +3787,7 @@
       "trough_price": 9800.0,
       "trough_date": "2026-07-20",
       "trough_pct": -34.58,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 246,
@@ -3806,7 +3806,7 @@
       "trough_price": 4050.0,
       "trough_date": "2026-07-29",
       "trough_pct": 303.39,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 245,
@@ -3825,7 +3825,7 @@
       "trough_price": 2970.0,
       "trough_date": "2026-11-23",
       "trough_pct": -34.65,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 244,
@@ -3844,7 +3844,7 @@
       "trough_price": 6300.0,
       "trough_date": "2026-07-30",
       "trough_pct": -20.05,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 243,
@@ -3863,7 +3863,7 @@
       "trough_price": 2270.0,
       "trough_date": "2026-06-08",
       "trough_pct": -15.61,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 242,
@@ -3882,7 +3882,7 @@
       "trough_price": 970.0,
       "trough_date": "2026-11-23",
       "trough_pct": -38.06,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 241,
@@ -3901,7 +3901,7 @@
       "trough_price": 1031.0,
       "trough_date": "2026-12-11",
       "trough_pct": -41.62,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 240,
@@ -3920,7 +3920,7 @@
       "trough_price": 2494.0,
       "trough_date": "2025-11-11",
       "trough_pct": 24.95,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 239,
@@ -3939,7 +3939,7 @@
       "trough_price": 1420.0,
       "trough_date": "2026-11-23",
       "trough_pct": -70.26,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 238,
@@ -3958,7 +3958,7 @@
       "trough_price": 6000.0,
       "trough_date": "2026-12-17",
       "trough_pct": -60.91,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 237,
@@ -3977,7 +3977,7 @@
       "trough_price": 3800.0,
       "trough_date": "2026-07-29",
       "trough_pct": -37.81,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 236,
@@ -3996,7 +3996,7 @@
       "trough_price": 486.0,
       "trough_date": "2026-03-23",
       "trough_pct": -66.46,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 235,
@@ -4015,7 +4015,7 @@
       "trough_price": 1410.0,
       "trough_date": "2026-06-23",
       "trough_pct": 44.17,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 234,
@@ -4034,7 +4034,7 @@
       "trough_price": 3110.0,
       "trough_date": "2026-06-26",
       "trough_pct": 102.34,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 233,
@@ -4053,7 +4053,7 @@
       "trough_price": 7100.0,
       "trough_date": "2026-11-25",
       "trough_pct": -34.08,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 232,
@@ -4072,7 +4072,7 @@
       "trough_price": 3965.0,
       "trough_date": "2026-12-18",
       "trough_pct": -40.47,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 231,
@@ -4091,7 +4091,7 @@
       "trough_price": 2155.0,
       "trough_date": "2026-07-29",
       "trough_pct": -31.8,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 229,
@@ -4110,7 +4110,7 @@
       "trough_price": 486.0,
       "trough_date": "2026-03-23",
       "trough_pct": -73.19,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 227,
@@ -4129,7 +4129,7 @@
       "trough_price": 4015.0,
       "trough_date": "2026-07-30",
       "trough_pct": -43.61,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 228,
@@ -4148,7 +4148,7 @@
       "trough_price": 5430.0,
       "trough_date": "2026-11-06",
       "trough_pct": -61.24,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 226,
@@ -4167,7 +4167,7 @@
       "trough_price": 810.0,
       "trough_date": "2026-11-26",
       "trough_pct": -69.32,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 225,
@@ -4186,7 +4186,7 @@
       "trough_price": 308.0,
       "trough_date": "2026-03-23",
       "trough_pct": -91.64,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 224,
@@ -4205,7 +4205,7 @@
       "trough_price": 11000.0,
       "trough_date": "2026-07-29",
       "trough_pct": -42.62,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 223,
@@ -4224,7 +4224,7 @@
       "trough_price": 7900.0,
       "trough_date": "2025-08-20",
       "trough_pct": -5.62,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 222,
@@ -4243,7 +4243,7 @@
       "trough_price": 4320.0,
       "trough_date": "2026-11-23",
       "trough_pct": -77.3,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 221,
@@ -4262,7 +4262,7 @@
       "trough_price": 2285.0,
       "trough_date": "2026-11-23",
       "trough_pct": -12.12,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 220,
@@ -4281,7 +4281,7 @@
       "trough_price": 2870.0,
       "trough_date": "2026-06-26",
       "trough_pct": -77.13,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 219,
@@ -4300,7 +4300,7 @@
       "trough_price": 1423.0,
       "trough_date": "2026-11-23",
       "trough_pct": -77.01,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 218,
@@ -4319,7 +4319,7 @@
       "trough_price": 4355.0,
       "trough_date": "2025-09-01",
       "trough_pct": -26.44,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 217,
@@ -4338,7 +4338,7 @@
       "trough_price": 1080.0,
       "trough_date": "2025-09-02",
       "trough_pct": -27.03,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 216,
@@ -4357,7 +4357,7 @@
       "trough_price": 6300.0,
       "trough_date": "2026-07-30",
       "trough_pct": -12.38,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 215,
@@ -4376,7 +4376,7 @@
       "trough_price": 1151.0,
       "trough_date": "2026-11-25",
       "trough_pct": -7.7,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 214,
@@ -4395,7 +4395,7 @@
       "trough_price": 1820.0,
       "trough_date": "2026-07-30",
       "trough_pct": -71.38,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 213,
@@ -4414,7 +4414,7 @@
       "trough_price": 797.0,
       "trough_date": "2026-07-22",
       "trough_pct": -33.8,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 211,
@@ -4433,7 +4433,7 @@
       "trough_price": 4835.0,
       "trough_date": "2026-11-26",
       "trough_pct": -61.99,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 212,
@@ -4452,7 +4452,7 @@
       "trough_price": 2270.0,
       "trough_date": "2026-01-08",
       "trough_pct": -9.2,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 210,
@@ -4471,7 +4471,7 @@
       "trough_price": 5430.0,
       "trough_date": "2026-11-06",
       "trough_pct": -66.32,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 209,
@@ -4490,7 +4490,7 @@
       "trough_price": 4320.0,
       "trough_date": "2026-11-23",
       "trough_pct": -86.0,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 207,
@@ -4509,7 +4509,7 @@
       "trough_price": 3560.0,
       "trough_date": "2025-09-08",
       "trough_pct": 320.8,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 208,
@@ -4528,7 +4528,7 @@
       "trough_price": 2535.0,
       "trough_date": "2025-12-02",
       "trough_pct": -27.47,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 206,
@@ -4547,7 +4547,7 @@
       "trough_price": 4050.0,
       "trough_date": "2026-07-29",
       "trough_pct": 355.06,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 205,
@@ -4566,7 +4566,7 @@
       "trough_price": 2940.0,
       "trough_date": "2025-12-24",
       "trough_pct": -43.5,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 202,
@@ -4585,7 +4585,7 @@
       "trough_price": 6330.0,
       "trough_date": "2026-10-15",
       "trough_pct": -23.09,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 203,
@@ -4604,7 +4604,7 @@
       "trough_price": 770.0,
       "trough_date": "2026-02-06",
       "trough_pct": -80.46,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 204,
@@ -4623,7 +4623,7 @@
       "trough_price": 797.0,
       "trough_date": "2026-07-22",
       "trough_pct": -34.99,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 201,
@@ -4642,7 +4642,7 @@
       "trough_price": 970.0,
       "trough_date": "2026-11-23",
       "trough_pct": -38.06,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 200,
@@ -4661,7 +4661,7 @@
       "trough_price": 6330.0,
       "trough_date": "2026-10-15",
       "trough_pct": -17.79,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 199,
@@ -4680,7 +4680,7 @@
       "trough_price": 5430.0,
       "trough_date": "2026-11-06",
       "trough_pct": -50.09,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 198,
@@ -4699,7 +4699,7 @@
       "trough_price": 770.0,
       "trough_date": "2026-02-06",
       "trough_pct": -80.13,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 196,
@@ -4718,7 +4718,7 @@
       "trough_price": 995.0,
       "trough_date": "2026-11-23",
       "trough_pct": -42.72,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 197,
@@ -4737,7 +4737,7 @@
       "trough_price": 3965.0,
       "trough_date": "2026-12-18",
       "trough_pct": -33.92,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 195,
@@ -4756,7 +4756,7 @@
       "trough_price": 11000.0,
       "trough_date": "2026-07-29",
       "trough_pct": -14.53,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 194,
@@ -4775,7 +4775,7 @@
       "trough_price": 5920.0,
       "trough_date": "2025-04-09",
       "trough_pct": -22.82,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 193,
@@ -4794,7 +4794,7 @@
       "trough_price": 3965.0,
       "trough_date": "2026-12-18",
       "trough_pct": -37.26,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 192,
@@ -4813,7 +4813,7 @@
       "trough_price": 1027.0,
       "trough_date": "2026-11-17",
       "trough_pct": -76.63,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 191,
@@ -4832,7 +4832,7 @@
       "trough_price": 1080.0,
       "trough_date": "2025-09-02",
       "trough_pct": -39.73,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 190,
@@ -4851,7 +4851,7 @@
       "trough_price": 3503.0,
       "trough_date": "2025-03-06",
       "trough_pct": 308.28,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 189,
@@ -4870,7 +4870,7 @@
       "trough_price": 1924.0,
       "trough_date": "2025-04-07",
       "trough_pct": -43.82,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 188,
@@ -4889,7 +4889,7 @@
       "trough_price": 2420.0,
       "trough_date": "2025-04-09",
       "trough_pct": -19.73,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 185,
@@ -4908,7 +4908,7 @@
       "trough_price": 1080.0,
       "trough_date": "2025-09-02",
       "trough_pct": -42.22,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 186,
@@ -4927,7 +4927,7 @@
       "trough_price": 308.0,
       "trough_date": "2026-03-23",
       "trough_pct": -93.69,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 187,
@@ -4946,7 +4946,7 @@
       "trough_price": 463.0,
       "trough_date": "2026-11-20",
       "trough_pct": -77.74,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 181,
@@ -4965,7 +4965,7 @@
       "trough_price": 64100.0,
       "trough_date": "2025-04-09",
       "trough_pct": -19.77,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 182,
@@ -4984,7 +4984,7 @@
       "trough_price": 463.0,
       "trough_date": "2026-11-20",
       "trough_pct": -81.1,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 180,
@@ -5003,7 +5003,7 @@
       "trough_price": 5430.0,
       "trough_date": "2026-11-06",
       "trough_pct": -46.29,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 179,
@@ -5022,7 +5022,7 @@
       "trough_price": 957.0,
       "trough_date": "2026-06-24",
       "trough_pct": -63.12,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 178,
@@ -5041,7 +5041,7 @@
       "trough_price": 908.0,
       "trough_date": "2026-11-23",
       "trough_pct": -60.64,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 177,
@@ -5060,7 +5060,7 @@
       "trough_price": 1985.0,
       "trough_date": "2025-04-09",
       "trough_pct": -13.88,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 176,
@@ -5079,7 +5079,7 @@
       "trough_price": 308.0,
       "trough_date": "2026-03-23",
       "trough_pct": -93.91,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 175,
@@ -5098,7 +5098,7 @@
       "trough_price": 17170.0,
       "trough_date": "2025-04-09",
       "trough_pct": -25.19,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 174,
@@ -5117,7 +5117,7 @@
       "trough_price": 797.0,
       "trough_date": "2026-07-22",
       "trough_pct": -31.53,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 173,
@@ -5136,7 +5136,7 @@
       "trough_price": 2965.0,
       "trough_date": "2024-12-09",
       "trough_pct": 347.21,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 172,
@@ -5155,7 +5155,7 @@
       "trough_price": 7500.0,
       "trough_date": "2026-11-23",
       "trough_pct": -66.06,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 171,
@@ -5174,7 +5174,7 @@
       "trough_price": 900.0,
       "trough_date": "2026-12-21",
       "trough_pct": -56.1,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 170,
@@ -5193,7 +5193,7 @@
       "trough_price": 1667.0,
       "trough_date": "2026-07-03",
       "trough_pct": 38.34,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 169,
@@ -5212,7 +5212,7 @@
       "trough_price": 1060.0,
       "trough_date": "2025-03-06",
       "trough_pct": -48.42,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 168,
@@ -5231,7 +5231,7 @@
       "trough_price": 2400.0,
       "trough_date": "2025-10-01",
       "trough_pct": -24.17,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 167,
@@ -5250,7 +5250,7 @@
       "trough_price": 1001.0,
       "trough_date": "2026-07-23",
       "trough_pct": -43.7,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 166,
@@ -5269,7 +5269,7 @@
       "trough_price": 446.0,
       "trough_date": "2026-11-25",
       "trough_pct": -91.71,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 165,
@@ -5288,7 +5288,7 @@
       "trough_price": 2940.0,
       "trough_date": "2025-12-24",
       "trough_pct": -59.18,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 164,
@@ -5307,7 +5307,7 @@
       "trough_price": 797.0,
       "trough_date": "2026-07-22",
       "trough_pct": -44.46,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 163,
@@ -5326,7 +5326,7 @@
       "trough_price": 5920.0,
       "trough_date": "2025-04-09",
       "trough_pct": -48.57,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 162,
@@ -5345,7 +5345,7 @@
       "trough_price": 725.0,
       "trough_date": "2026-06-26",
       "trough_pct": -59.81,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 161,
@@ -5364,7 +5364,7 @@
       "trough_price": 797.0,
       "trough_date": "2026-07-22",
       "trough_pct": -46.72,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 160,
@@ -5383,7 +5383,7 @@
       "trough_price": 7080.0,
       "trough_date": "2024-12-09",
       "trough_pct": -55.1,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 158,
@@ -5402,7 +5402,7 @@
       "trough_price": 9620.0,
       "trough_date": "2025-04-09",
       "trough_pct": -54.3,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 153,
@@ -5421,7 +5421,7 @@
       "trough_price": 880.0,
       "trough_date": "2026-12-11",
       "trough_pct": -54.05,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 152,
@@ -5440,7 +5440,7 @@
       "trough_price": 3200.0,
       "trough_date": "2026-11-23",
       "trough_pct": -43.26,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 151,
@@ -5459,7 +5459,7 @@
       "trough_price": 9000.0,
       "trough_date": "2026-11-23",
       "trough_pct": -34.07,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 146,
@@ -5478,7 +5478,7 @@
       "trough_price": 4135.0,
       "trough_date": "2024-12-10",
       "trough_pct": -30.39,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 145,
@@ -5497,7 +5497,7 @@
       "trough_price": 1700.0,
       "trough_date": "2026-10-16",
       "trough_pct": -26.09,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 144,
@@ -5516,7 +5516,7 @@
       "trough_price": 4015.0,
       "trough_date": "2026-07-30",
       "trough_pct": -67.8,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 143,
@@ -5535,7 +5535,7 @@
       "trough_price": 2835.0,
       "trough_date": "2026-06-26",
       "trough_pct": -52.3,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 142,
@@ -5554,7 +5554,7 @@
       "trough_price": 9190.0,
       "trough_date": "2024-12-09",
       "trough_pct": -49.7,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 141,
@@ -5573,7 +5573,7 @@
       "trough_price": 43500.0,
       "trough_date": "2025-04-09",
       "trough_pct": -21.62,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 140,
@@ -5592,7 +5592,7 @@
       "trough_price": 7500.0,
       "trough_date": "2026-11-23",
       "trough_pct": -56.24,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 139,
@@ -5611,7 +5611,7 @@
       "trough_price": 5077.0,
       "trough_date": "2024-12-10",
       "trough_pct": -82.0,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 138,
@@ -5630,7 +5630,7 @@
       "trough_price": 1044.0,
       "trough_date": "2024-12-26",
       "trough_pct": 53.53,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 137,
@@ -5649,7 +5649,7 @@
       "trough_price": 3965.0,
       "trough_date": "2026-12-18",
       "trough_pct": -51.17,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 136,
@@ -5668,7 +5668,7 @@
       "trough_price": 1346.0,
       "trough_date": "2024-12-09",
       "trough_pct": -23.61,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 135,
@@ -5687,7 +5687,7 @@
       "trough_price": 2260.0,
       "trough_date": "2026-07-29",
       "trough_pct": -79.45,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 134,
@@ -5706,7 +5706,7 @@
       "trough_price": 1751.0,
       "trough_date": "2026-11-25",
       "trough_pct": -58.9,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 132,
@@ -5725,7 +5725,7 @@
       "trough_price": 901.0,
       "trough_date": "2026-06-25",
       "trough_pct": -90.0,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 133,
@@ -5744,7 +5744,7 @@
       "trough_price": 1370.0,
       "trough_date": "2026-11-06",
       "trough_pct": -84.62,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 130,
@@ -5763,7 +5763,7 @@
       "trough_price": 6000.0,
       "trough_date": "2026-12-17",
       "trough_pct": -69.5,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 129,
@@ -5782,7 +5782,7 @@
       "trough_price": 2790.0,
       "trough_date": "2024-02-08",
       "trough_pct": 324.01,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 128,
@@ -5801,7 +5801,7 @@
       "trough_price": 9110.0,
       "trough_date": "2026-07-30",
       "trough_pct": -40.26,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 127,
@@ -5820,7 +5820,7 @@
       "trough_price": 880.0,
       "trough_date": "2026-07-30",
       "trough_pct": -53.97,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 126,
@@ -5839,7 +5839,7 @@
       "trough_price": 7760.0,
       "trough_date": "2026-11-23",
       "trough_pct": -64.89,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 125,
@@ -5858,7 +5858,7 @@
       "trough_price": 4520.0,
       "trough_date": "2026-07-30",
       "trough_pct": -70.71,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 124,
@@ -5877,7 +5877,7 @@
       "trough_price": 4640.0,
       "trough_date": "2026-11-26",
       "trough_pct": -70.29,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 123,
@@ -5896,7 +5896,7 @@
       "trough_price": 1027.0,
       "trough_date": "2026-11-17",
       "trough_pct": -56.3,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 122,
@@ -5915,7 +5915,7 @@
       "trough_price": 4200.0,
       "trough_date": "2024-12-10",
       "trough_pct": -59.02,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 121,
@@ -5934,7 +5934,7 @@
       "trough_price": 996.0,
       "trough_date": "2023-11-16",
       "trough_pct": -23.91,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 119,
@@ -5953,7 +5953,7 @@
       "trough_price": 2815.0,
       "trough_date": "2024-04-19",
       "trough_pct": -16.84,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 118,
@@ -5972,7 +5972,7 @@
       "trough_price": 3755.0,
       "trough_date": "2024-11-13",
       "trough_pct": -37.42,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 117,
@@ -5991,7 +5991,7 @@
       "trough_price": 335.0,
       "trough_date": "2026-10-13",
       "trough_pct": -76.96,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 116,
@@ -6010,7 +6010,7 @@
       "trough_price": 3965.0,
       "trough_date": "2026-12-18",
       "trough_pct": -65.22,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 115,
@@ -6029,7 +6029,7 @@
       "trough_price": 7500.0,
       "trough_date": "2026-11-23",
       "trough_pct": -54.38,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 114,
@@ -6048,7 +6048,7 @@
       "trough_price": 6850.0,
       "trough_date": "2024-12-09",
       "trough_pct": -27.59,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 113,
@@ -6067,7 +6067,7 @@
       "trough_price": 2277.0,
       "trough_date": "2026-11-23",
       "trough_pct": -58.52,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 112,
@@ -6086,7 +6086,7 @@
       "trough_price": 3990.0,
       "trough_date": "2024-12-04",
       "trough_pct": -27.72,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 111,
@@ -6105,7 +6105,7 @@
       "trough_price": 2155.0,
       "trough_date": "2026-11-06",
       "trough_pct": -81.24,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 110,
@@ -6124,7 +6124,7 @@
       "trough_price": 1450.0,
       "trough_date": "2026-11-06",
       "trough_pct": -64.02,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 109,
@@ -6143,7 +6143,7 @@
       "trough_price": 3095.0,
       "trough_date": "2026-07-30",
       "trough_pct": -66.72,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 108,
@@ -6162,7 +6162,7 @@
       "trough_price": 6890.0,
       "trough_date": "2026-07-29",
       "trough_pct": -30.75,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 107,
@@ -6181,7 +6181,7 @@
       "trough_price": 7869.0,
       "trough_date": "2023-06-12",
       "trough_pct": -39.56,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 106,
@@ -6200,7 +6200,7 @@
       "trough_price": 1491.0,
       "trough_date": "2026-06-23",
       "trough_pct": -77.91,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 104,
@@ -6219,7 +6219,7 @@
       "trough_price": 6900.0,
       "trough_date": "2024-12-09",
       "trough_pct": -52.93,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 103,
@@ -6238,7 +6238,7 @@
       "trough_price": 11550.0,
       "trough_date": "2024-12-04",
       "trough_pct": -30.55,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 102,
@@ -6257,7 +6257,7 @@
       "trough_price": 9750.0,
       "trough_date": "2024-08-05",
       "trough_pct": -37.74,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 101,
@@ -6276,7 +6276,7 @@
       "trough_price": 1541.0,
       "trough_date": "2024-12-09",
       "trough_pct": -36.45,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 98,
@@ -6295,7 +6295,7 @@
       "trough_price": 1791.0,
       "trough_date": "2024-12-09",
       "trough_pct": -61.19,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 99,
@@ -6314,7 +6314,7 @@
       "trough_price": 1175.0,
       "trough_date": "2026-07-29",
       "trough_pct": -65.99,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 100,
@@ -6333,7 +6333,7 @@
       "trough_price": 5610.0,
       "trough_date": "2026-12-07",
       "trough_pct": -66.18,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 95,
@@ -6352,7 +6352,7 @@
       "trough_price": 6875.0,
       "trough_date": "2023-04-25",
       "trough_pct": -8.72,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 96,
@@ -6371,7 +6371,7 @@
       "trough_price": 1751.0,
       "trough_date": "2026-11-25",
       "trough_pct": -54.47,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 97,
@@ -6390,7 +6390,7 @@
       "trough_price": 957.0,
       "trough_date": "2026-06-24",
       "trough_pct": -83.81,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 92,
@@ -6409,7 +6409,7 @@
       "trough_price": 1877.0,
       "trough_date": "2026-11-24",
       "trough_pct": -91.66,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 93,
@@ -6428,7 +6428,7 @@
       "trough_price": 7500.0,
       "trough_date": "2026-11-23",
       "trough_pct": -69.94,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 94,
@@ -6447,7 +6447,7 @@
       "trough_price": 6890.0,
       "trough_date": "2026-07-29",
       "trough_pct": -31.24,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 91,
@@ -6466,7 +6466,7 @@
       "trough_price": 5077.0,
       "trough_date": "2024-12-10",
       "trough_pct": -74.93,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 90,
@@ -6485,7 +6485,7 @@
       "trough_price": 61.0,
       "trough_date": "2026-10-06",
       "trough_pct": -92.74,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 89,
@@ -6504,7 +6504,7 @@
       "trough_price": 21500.0,
       "trough_date": "2026-06-29",
       "trough_pct": -50.23,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 88,
@@ -6523,7 +6523,7 @@
       "trough_price": 5060.0,
       "trough_date": "2024-12-20",
       "trough_pct": -25.94,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 87,
@@ -6542,7 +6542,7 @@
       "trough_price": 7750.0,
       "trough_date": "2023-03-16",
       "trough_pct": -6.06,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 86,
@@ -6561,7 +6561,7 @@
       "trough_price": 1491.0,
       "trough_date": "2026-06-23",
       "trough_pct": -80.09,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 85,
@@ -6580,7 +6580,7 @@
       "trough_price": 2805.0,
       "trough_date": "2026-11-23",
       "trough_pct": -60.77,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 84,
@@ -6599,7 +6599,7 @@
       "trough_price": 7500.0,
       "trough_date": "2026-11-23",
       "trough_pct": -68.29,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 83,
@@ -6618,7 +6618,7 @@
       "trough_price": 82.0,
       "trough_date": "2026-11-11",
       "trough_pct": -98.29,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 82,
@@ -6637,7 +6637,7 @@
       "trough_price": 6900.0,
       "trough_date": "2024-12-09",
       "trough_pct": -55.71,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 81,
@@ -6656,7 +6656,7 @@
       "trough_price": 5077.0,
       "trough_date": "2024-12-10",
       "trough_pct": -74.36,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 80,
@@ -6675,7 +6675,7 @@
       "trough_price": 490.0,
       "trough_date": "2026-11-23",
       "trough_pct": -94.21,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 79,
@@ -6694,7 +6694,7 @@
       "trough_price": 1450.0,
       "trough_date": "2026-11-06",
       "trough_pct": -62.92,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 78,
@@ -6713,7 +6713,7 @@
       "trough_price": 6820.0,
       "trough_date": "2023-01-03",
       "trough_pct": -15.28,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 77,
@@ -6732,7 +6732,7 @@
       "trough_price": 11550.0,
       "trough_date": "2024-12-04",
       "trough_pct": -9.06,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 76,
@@ -6751,7 +6751,7 @@
       "trough_price": 4050.0,
       "trough_date": "2024-12-09",
       "trough_pct": -68.36,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 75,
@@ -6770,7 +6770,7 @@
       "trough_price": 4600.0,
       "trough_date": "2026-06-26",
       "trough_pct": -23.46,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 74,
@@ -6789,7 +6789,7 @@
       "trough_price": 6875.0,
       "trough_date": "2023-04-25",
       "trough_pct": -29.54,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 73,
@@ -6808,7 +6808,7 @@
       "trough_price": 2735.0,
       "trough_date": "2025-04-04",
       "trough_pct": 78.76,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 72,
@@ -6827,7 +6827,7 @@
       "trough_price": 5730.0,
       "trough_date": "2025-04-09",
       "trough_pct": -24.61,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 71,
@@ -6846,7 +6846,7 @@
       "trough_price": 1214.0,
       "trough_date": "2024-12-09",
       "trough_pct": -71.13,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 70,
@@ -6865,7 +6865,7 @@
       "trough_price": 1541.0,
       "trough_date": "2024-12-09",
       "trough_pct": -13.67,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 69,
@@ -6884,7 +6884,7 @@
       "trough_price": 4240.0,
       "trough_date": "2026-07-30",
       "trough_pct": -75.91,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 68,
@@ -6903,7 +6903,7 @@
       "trough_price": 7950.0,
       "trough_date": "2025-04-07",
       "trough_pct": -54.28,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 67,
@@ -6922,7 +6922,7 @@
       "trough_price": 50000.0,
       "trough_date": "2025-05-23",
       "trough_pct": -50.74,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 66,
@@ -6941,7 +6941,7 @@
       "trough_price": 2805.0,
       "trough_date": "2026-11-23",
       "trough_pct": -67.42,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 65,
@@ -6960,7 +6960,7 @@
       "trough_price": 8172.0,
       "trough_date": "2024-12-09",
       "trough_pct": -31.26,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 64,
@@ -6979,7 +6979,7 @@
       "trough_price": 5077.0,
       "trough_date": "2024-12-10",
       "trough_pct": -75.82,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 62,
@@ -6998,7 +6998,7 @@
       "trough_price": 5610.0,
       "trough_date": "2026-12-07",
       "trough_pct": -46.82,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 61,
@@ -7017,7 +7017,7 @@
       "trough_price": 2825.0,
       "trough_date": "2025-02-04",
       "trough_pct": -80.65,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 60,
@@ -7036,7 +7036,7 @@
       "trough_price": 7500.0,
       "trough_date": "2026-11-23",
       "trough_pct": -69.64,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 59,
@@ -7055,7 +7055,7 @@
       "trough_price": 690.0,
       "trough_date": "2024-12-09",
       "trough_pct": -81.01,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 58,
@@ -7074,7 +7074,7 @@
       "trough_price": 1751.0,
       "trough_date": "2026-11-25",
       "trough_pct": -65.91,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 57,
@@ -7093,7 +7093,7 @@
       "trough_price": 5340.0,
       "trough_date": "2024-12-10",
       "trough_pct": -52.53,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 7,
@@ -7112,7 +7112,7 @@
       "trough_price": 1791.0,
       "trough_date": "2024-12-09",
       "trough_pct": -68.02,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 55,
@@ -7131,7 +7131,7 @@
       "trough_price": 6890.0,
       "trough_date": "2026-07-29",
       "trough_pct": -33.43,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 54,
@@ -7150,7 +7150,7 @@
       "trough_price": 6590.0,
       "trough_date": "2022-07-13",
       "trough_pct": -17.52,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 53,
@@ -7169,7 +7169,7 @@
       "trough_price": 1875.0,
       "trough_date": "2026-11-06",
       "trough_pct": -73.1,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 52,
@@ -7188,7 +7188,7 @@
       "trough_price": 7500.0,
       "trough_date": "2026-11-23",
       "trough_pct": -76.34,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 51,
@@ -7207,7 +7207,7 @@
       "trough_price": 2235.0,
       "trough_date": "2022-10-13",
       "trough_pct": -31.02,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 50,
@@ -7226,7 +7226,7 @@
       "trough_price": 4240.0,
       "trough_date": "2026-07-30",
       "trough_pct": -62.62,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 48,
@@ -7245,7 +7245,7 @@
       "trough_price": 2735.0,
       "trough_date": "2025-04-04",
       "trough_pct": -1.08,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 47,
@@ -7264,7 +7264,7 @@
       "trough_price": 1175.0,
       "trough_date": "2026-07-29",
       "trough_pct": -74.54,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 49,
@@ -7283,7 +7283,7 @@
       "trough_price": 2015.0,
       "trough_date": "2026-11-23",
       "trough_pct": -75.93,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 46,
@@ -7302,7 +7302,7 @@
       "trough_price": 5340.0,
       "trough_date": "2024-12-10",
       "trough_pct": -68.21,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 45,
@@ -7321,7 +7321,7 @@
       "trough_price": 1877.0,
       "trough_date": "2026-11-24",
       "trough_pct": -93.73,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 44,
@@ -7340,7 +7340,7 @@
       "trough_price": 957.0,
       "trough_date": "2026-06-24",
       "trough_pct": -86.19,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 43,
@@ -7359,7 +7359,7 @@
       "trough_price": 2610.0,
       "trough_date": "2022-10-13",
       "trough_pct": -45.28,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 42,
@@ -7378,7 +7378,7 @@
       "trough_price": 3450.0,
       "trough_date": "2026-11-19",
       "trough_pct": -84.53,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 41,
@@ -7397,7 +7397,7 @@
       "trough_price": 683.0,
       "trough_date": "2026-11-12",
       "trough_pct": -88.61,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 40,
@@ -7416,7 +7416,7 @@
       "trough_price": 82.0,
       "trough_date": "2026-11-11",
       "trough_pct": -99.41,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 39,
@@ -7435,7 +7435,7 @@
       "trough_price": 4050.0,
       "trough_date": "2024-12-09",
       "trough_pct": -70.44,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 38,
@@ -7454,7 +7454,7 @@
       "trough_price": 6010.0,
       "trough_date": "2022-10-13",
       "trough_pct": -66.24,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 37,
@@ -7473,7 +7473,7 @@
       "trough_price": 14950.0,
       "trough_date": "2022-01-28",
       "trough_pct": -16.48,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 36,
@@ -7492,7 +7492,7 @@
       "trough_price": 6322.0,
       "trough_date": "2024-12-09",
       "trough_pct": -85.37,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 35,
@@ -7511,7 +7511,7 @@
       "trough_price": 2590.0,
       "trough_date": "2026-12-15",
       "trough_pct": -72.06,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 33,
@@ -7530,7 +7530,7 @@
       "trough_price": 6430.0,
       "trough_date": "2023-01-03",
       "trough_pct": -46.86,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 32,
@@ -7549,7 +7549,7 @@
       "trough_price": 1998.0,
       "trough_date": "2026-06-24",
       "trough_pct": -93.87,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 31,
@@ -7568,7 +7568,7 @@
       "trough_price": 690.0,
       "trough_date": "2024-12-09",
       "trough_pct": -82.96,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 30,
@@ -7587,7 +7587,7 @@
       "trough_price": 2355.0,
       "trough_date": "2026-11-25",
       "trough_pct": -81.23,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 29,
@@ -7606,7 +7606,7 @@
       "trough_price": 606.0,
       "trough_date": "2023-07-26",
       "trough_pct": -81.41,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 28,
@@ -7625,7 +7625,7 @@
       "trough_price": 1292.0,
       "trough_date": "2026-07-30",
       "trough_pct": -76.51,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 27,
@@ -7644,7 +7644,7 @@
       "trough_price": 2525.0,
       "trough_date": "2026-11-19",
       "trough_pct": -58.81,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 26,
@@ -7663,7 +7663,7 @@
       "trough_price": 1061.0,
       "trough_date": "2026-11-06",
       "trough_pct": -70.53,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 25,
@@ -7682,7 +7682,7 @@
       "trough_price": 17200.0,
       "trough_date": "2021-11-29",
       "trough_pct": -17.7,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 24,
@@ -7701,7 +7701,7 @@
       "trough_price": 1908.0,
       "trough_date": "2026-08-25",
       "trough_pct": -69.95,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 23,
@@ -7720,7 +7720,7 @@
       "trough_price": 3150.0,
       "trough_date": "2026-11-26",
       "trough_pct": -85.14,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 22,
@@ -7739,7 +7739,7 @@
       "trough_price": 2355.0,
       "trough_date": "2026-11-25",
       "trough_pct": -65.15,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 21,
@@ -7758,7 +7758,7 @@
       "trough_price": 901.0,
       "trough_date": "2026-06-29",
       "trough_pct": -95.81,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 20,
@@ -7777,7 +7777,7 @@
       "trough_price": 3795.0,
       "trough_date": "2022-10-17",
       "trough_pct": -59.19,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 19,
@@ -7796,7 +7796,7 @@
       "trough_price": 4235.0,
       "trough_date": "2026-09-17",
       "trough_pct": -82.28,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 18,
@@ -7815,7 +7815,7 @@
       "trough_price": 5077.0,
       "trough_date": "2024-12-10",
       "trough_pct": -76.47,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 17,
@@ -7834,7 +7834,7 @@
       "trough_price": 2090.0,
       "trough_date": "2026-11-17",
       "trough_pct": -73.94,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 16,
@@ -7853,7 +7853,7 @@
       "trough_price": 6890.0,
       "trough_date": "2026-07-29",
       "trough_pct": -40.35,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 15,
@@ -7872,7 +7872,7 @@
       "trough_price": 6800.0,
       "trough_date": "2026-11-26",
       "trough_pct": -64.68,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "wr_id": 56,
@@ -7891,7 +7891,7 @@
       "trough_price": 1292.0,
       "trough_date": "2026-07-30",
       "trough_pct": -78.99,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     }
   ]
 }
